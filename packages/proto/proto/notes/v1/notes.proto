@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package notes.v1;
 
-option go_package = "github.com/veksen-enterprises/monorepo-boilerplate/apps/api-go/internal/gen/notes/v1;notesv1";
+option go_package = "github.com/fueled-by-donuts/monorepo-boilerplate/apps/api-go/internal/gen/notes/v1;notesv1";
 
 // A note owned by the Clerk user who created it.
 message Note {

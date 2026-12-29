@@ -8,8 +8,8 @@ import (
 
 	"connectrpc.com/connect"
 
-	notesv1 "github.com/veksen-enterprises/monorepo-boilerplate/apps/api-go/internal/gen/notes/v1"
-	"github.com/veksen-enterprises/monorepo-boilerplate/apps/api-go/internal/store"
+	notesv1 "github.com/fueled-by-donuts/monorepo-boilerplate/apps/api-go/internal/gen/notes/v1"
+	"github.com/fueled-by-donuts/monorepo-boilerplate/apps/api-go/internal/store"
 )
 
 // NotesServer implements notes.v1.NotesService against the shared @repo/proto contract.

@@ -9,20 +9,20 @@ import { NotesService } from "./notes_pb";
  *
  * @generated from rpc notes.v1.NotesService.ListNotes
  */
-export const listNotes: (typeof NotesService)["method"]["listNotes"];
+export const listNotes: typeof NotesService["method"]["listNotes"];
 /**
  * @generated from rpc notes.v1.NotesService.GetNote
  */
-export const getNote: (typeof NotesService)["method"]["getNote"];
+export const getNote: typeof NotesService["method"]["getNote"];
 /**
  * Create is public in the sample (attributes to the caller if authenticated).
  *
  * @generated from rpc notes.v1.NotesService.CreateNote
  */
-export const createNote: (typeof NotesService)["method"]["createNote"];
+export const createNote: typeof NotesService["method"]["createNote"];
 /**
  * Clerk-protected: only the authenticated owner may delete.
  *
  * @generated from rpc notes.v1.NotesService.DeleteNote
  */
-export const deleteNote: (typeof NotesService)["method"]["deleteNote"];
+export const deleteNote: typeof NotesService["method"]["deleteNote"];

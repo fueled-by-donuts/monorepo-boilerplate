@@ -10,10 +10,10 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	notesv1 "github.com/veksen-enterprises/monorepo-boilerplate/apps/api-go/internal/gen/notes/v1"
-	"github.com/veksen-enterprises/monorepo-boilerplate/apps/api-go/internal/gen/notes/v1/notesv1connect"
-	"github.com/veksen-enterprises/monorepo-boilerplate/apps/api-go/internal/rpc"
-	"github.com/veksen-enterprises/monorepo-boilerplate/apps/api-go/internal/testutil"
+	notesv1 "github.com/fueled-by-donuts/monorepo-boilerplate/apps/api-go/internal/gen/notes/v1"
+	"github.com/fueled-by-donuts/monorepo-boilerplate/apps/api-go/internal/gen/notes/v1/notesv1connect"
+	"github.com/fueled-by-donuts/monorepo-boilerplate/apps/api-go/internal/rpc"
+	"github.com/fueled-by-donuts/monorepo-boilerplate/apps/api-go/internal/testutil"
 )
 
 // fakeAuth injects a user id without hitting Clerk (an unmanaged dependency).

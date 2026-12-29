@@ -7,8 +7,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/veksen-enterprises/monorepo-boilerplate/apps/api-go/internal/store"
-	"github.com/veksen-enterprises/monorepo-boilerplate/apps/api-go/internal/testutil"
+	"github.com/fueled-by-donuts/monorepo-boilerplate/apps/api-go/internal/store"
+	"github.com/fueled-by-donuts/monorepo-boilerplate/apps/api-go/internal/testutil"
 )
 
 func TestStore_CreateThenGet(t *testing.T) {

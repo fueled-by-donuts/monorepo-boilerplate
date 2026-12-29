@@ -2,12 +2,8 @@
 // @generated from file notes/v1/notes.proto (package notes.v1, syntax proto3)
 /* eslint-disable */
 
+import type { GenFile, GenMessage, GenService } from "@bufbuild/protobuf/codegenv2";
 import type { Message } from "@bufbuild/protobuf";
-import type {
-  GenFile,
-  GenMessage,
-  GenService,
-} from "@bufbuild/protobuf/codegenv2";
 
 /**
  * Describes the file notes/v1/notes.proto.
@@ -57,8 +53,8 @@ export declare const NoteSchema: GenMessage<Note>;
 /**
  * @generated from message notes.v1.ListNotesRequest
  */
-export declare type ListNotesRequest =
-  Message<"notes.v1.ListNotesRequest"> & {};
+export declare type ListNotesRequest = Message<"notes.v1.ListNotesRequest"> & {
+};
 
 /**
  * Describes the message notes.v1.ListNotesRequest.
@@ -69,13 +65,12 @@ export declare const ListNotesRequestSchema: GenMessage<ListNotesRequest>;
 /**
  * @generated from message notes.v1.ListNotesResponse
  */
-export declare type ListNotesResponse =
-  Message<"notes.v1.ListNotesResponse"> & {
-    /**
-     * @generated from field: repeated notes.v1.Note notes = 1;
-     */
-    notes: Note[];
-  };
+export declare type ListNotesResponse = Message<"notes.v1.ListNotesResponse"> & {
+  /**
+   * @generated from field: repeated notes.v1.Note notes = 1;
+   */
+  notes: Note[];
+};
 
 /**
  * Describes the message notes.v1.ListNotesResponse.
@@ -86,18 +81,17 @@ export declare const ListNotesResponseSchema: GenMessage<ListNotesResponse>;
 /**
  * @generated from message notes.v1.CreateNoteRequest
  */
-export declare type CreateNoteRequest =
-  Message<"notes.v1.CreateNoteRequest"> & {
-    /**
-     * @generated from field: string title = 1;
-     */
-    title: string;
+export declare type CreateNoteRequest = Message<"notes.v1.CreateNoteRequest"> & {
+  /**
+   * @generated from field: string title = 1;
+   */
+  title: string;
 
-    /**
-     * @generated from field: string body = 2;
-     */
-    body: string;
-  };
+  /**
+   * @generated from field: string body = 2;
+   */
+  body: string;
+};
 
 /**
  * Describes the message notes.v1.CreateNoteRequest.
@@ -108,13 +102,12 @@ export declare const CreateNoteRequestSchema: GenMessage<CreateNoteRequest>;
 /**
  * @generated from message notes.v1.CreateNoteResponse
  */
-export declare type CreateNoteResponse =
-  Message<"notes.v1.CreateNoteResponse"> & {
-    /**
-     * @generated from field: notes.v1.Note note = 1;
-     */
-    note?: Note | undefined;
-  };
+export declare type CreateNoteResponse = Message<"notes.v1.CreateNoteResponse"> & {
+  /**
+   * @generated from field: notes.v1.Note note = 1;
+   */
+  note?: Note | undefined;
+};
 
 /**
  * Describes the message notes.v1.CreateNoteResponse.
@@ -157,13 +150,12 @@ export declare const GetNoteResponseSchema: GenMessage<GetNoteResponse>;
 /**
  * @generated from message notes.v1.DeleteNoteRequest
  */
-export declare type DeleteNoteRequest =
-  Message<"notes.v1.DeleteNoteRequest"> & {
-    /**
-     * @generated from field: string id = 1;
-     */
-    id: string;
-  };
+export declare type DeleteNoteRequest = Message<"notes.v1.DeleteNoteRequest"> & {
+  /**
+   * @generated from field: string id = 1;
+   */
+  id: string;
+};
 
 /**
  * Describes the message notes.v1.DeleteNoteRequest.
@@ -174,8 +166,8 @@ export declare const DeleteNoteRequestSchema: GenMessage<DeleteNoteRequest>;
 /**
  * @generated from message notes.v1.DeleteNoteResponse
  */
-export declare type DeleteNoteResponse =
-  Message<"notes.v1.DeleteNoteResponse"> & {};
+export declare type DeleteNoteResponse = Message<"notes.v1.DeleteNoteResponse"> & {
+};
 
 /**
  * Describes the message notes.v1.DeleteNoteResponse.
@@ -198,7 +190,7 @@ export declare const NotesService: GenService<{
     methodKind: "unary";
     input: typeof ListNotesRequestSchema;
     output: typeof ListNotesResponseSchema;
-  };
+  },
   /**
    * @generated from rpc notes.v1.NotesService.GetNote
    */
@@ -206,7 +198,7 @@ export declare const NotesService: GenService<{
     methodKind: "unary";
     input: typeof GetNoteRequestSchema;
     output: typeof GetNoteResponseSchema;
-  };
+  },
   /**
    * Create is public in the sample (attributes to the caller if authenticated).
    *
@@ -216,7 +208,7 @@ export declare const NotesService: GenService<{
     methodKind: "unary";
     input: typeof CreateNoteRequestSchema;
     output: typeof CreateNoteResponseSchema;
-  };
+  },
   /**
    * Clerk-protected: only the authenticated owner may delete.
    *
@@ -226,5 +218,6 @@ export declare const NotesService: GenService<{
     methodKind: "unary";
     input: typeof DeleteNoteRequestSchema;
     output: typeof DeleteNoteResponseSchema;
-  };
+  },
 }>;
+
