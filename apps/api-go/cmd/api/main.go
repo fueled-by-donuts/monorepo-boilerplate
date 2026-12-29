@@ -14,10 +14,10 @@ import (
 	"github.com/go-chi/chi/v5/middleware"
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/veksen-enterprises/monorepo-boilerplate/apps/api-go/internal/config"
-	"github.com/veksen-enterprises/monorepo-boilerplate/apps/api-go/internal/gen/notes/v1/notesv1connect"
-	"github.com/veksen-enterprises/monorepo-boilerplate/apps/api-go/internal/rpc"
-	"github.com/veksen-enterprises/monorepo-boilerplate/apps/api-go/internal/store"
+	"github.com/fueled-by-donuts/monorepo-boilerplate/apps/api-go/internal/config"
+	"github.com/fueled-by-donuts/monorepo-boilerplate/apps/api-go/internal/gen/notes/v1/notesv1connect"
+	"github.com/fueled-by-donuts/monorepo-boilerplate/apps/api-go/internal/rpc"
+	"github.com/fueled-by-donuts/monorepo-boilerplate/apps/api-go/internal/store"
 )
 
 func main() {

@@ -9,7 +9,7 @@ import (
 	"github.com/stretchr/testify/require"
 	tcpostgres "github.com/testcontainers/testcontainers-go/modules/postgres"
 
-	"github.com/veksen-enterprises/monorepo-boilerplate/apps/api-go/internal/store"
+	"github.com/fueled-by-donuts/monorepo-boilerplate/apps/api-go/internal/store"
 )
 
 // NewStore starts a throwaway Postgres via testcontainers, applies the real

@@ -1,4 +1,4 @@
-module github.com/veksen-enterprises/monorepo-boilerplate/apps/api-go
+module github.com/fueled-by-donuts/monorepo-boilerplate/apps/api-go
 
 go 1.25.7
 

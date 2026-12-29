@@ -475,7 +475,7 @@ const file_notes_v1_notes_proto_rawDesc = "" +
 	"\n" +
 	"CreateNote\x12\x1b.notes.v1.CreateNoteRequest\x1a\x1c.notes.v1.CreateNoteResponse\x12G\n" +
 	"\n" +
-	"DeleteNote\x12\x1b.notes.v1.DeleteNoteRequest\x1a\x1c.notes.v1.DeleteNoteResponseB^Z\\github.com/veksen-enterprises/monorepo-boilerplate/apps/api-go/internal/gen/notes/v1;notesv1b\x06proto3"
+	"DeleteNote\x12\x1b.notes.v1.DeleteNoteRequest\x1a\x1c.notes.v1.DeleteNoteResponseB\\ZZgithub.com/fueled-by-donuts/monorepo-boilerplate/apps/api-go/internal/gen/notes/v1;notesv1b\x06proto3"
 
 var (
 	file_notes_v1_notes_proto_rawDescOnce sync.Once

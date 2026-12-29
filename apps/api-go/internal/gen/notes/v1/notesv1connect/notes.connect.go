@@ -8,7 +8,7 @@ import (
 	connect "connectrpc.com/connect"
 	context "context"
 	errors "errors"
-	v1 "github.com/veksen-enterprises/monorepo-boilerplate/apps/api-go/internal/gen/notes/v1"
+	v1 "github.com/fueled-by-donuts/monorepo-boilerplate/apps/api-go/internal/gen/notes/v1"
 	http "net/http"
 	strings "strings"
 )
